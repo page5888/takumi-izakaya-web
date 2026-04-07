@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="花蓮最受歡迎的日式居酒屋，提供新鮮壽司、燒烤、串燒與精選清酒。4.7 星評價，親切老闆與員工，是朋友聚餐的最佳選擇。">
+    <meta name="keywords" content="花蓮居酒屋, 日式燒烤, 壽司推薦, 花蓮美食, 日本料理, 居酒屋">
+    <meta name="author" content="竹汌日式居酒屋">
+    
+    <!-- Open Graph Tags for Social Sharing -->
+    <meta property="og:title" content="竹汌日式居酒屋 - 花蓮燒烤壽司居酒屋推薦">
+    <meta property="og:description" content="花蓮最受歡迎的日式居酒屋，提供新鮮壽司、燒烤、串燒與精選清酒。4.7 星評價。">
+    <meta property="og:type" content="business.business">
+    <meta property="og:url" content="https://takumi-izakaya.github.io/">
+    <meta property="og:image" content="https://lh3.googleusercontent.com/gps-cs-s/AHVAwerzJjzwqjyYrf6MMWxGvUZNEY-VbZ5OXmuOBuT3IxjKFAyQaijI5dsrH2o1Qb7yvJvrULKM-XGK_FmH06cMAf8GdYUdj2Ut8jmztnGm9KNnVo37o_FKOpN-Rrsd-_o766rkzTyt=w1200-h630">
+    
+    <!-- LocalBusiness JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "竹汌日式居酒屋",
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwerzJjzwqjyYrf6MMWxGvUZNEY-VbZ5OXmuOBuT3IxjKFAyQaijI5dsrH2o1Qb7yvJvrULKM-XGK_FmH06cMAf8GdYUdj2Ut8jmztnGm9KNnVo37o_FKOpN-Rrsd-_o766rkzTyt=w1200-h630",
+        "description": "花蓮最受歡迎的日式居酒屋，提供新鮮壽司、燒烤、串燒與精選清酒。",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "進豐街 6-3 號",
+            "addressLocality": "花蓮市",
+            "addressRegion": "花蓮縣",
+            "postalCode": "970",
+            "addressCountry": "TW"
+        },
+        "telephone": "+886-3-832-0920",
+        "url": "https://www.facebook.com/takumi.izakaya",
+        "priceRange": "NT$400–600",
+        "ratingValue": "4.7",
+        "reviewCount": "576",
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "opens": "17:30",
+            "closes": "00:00"
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.7",
+            "reviewCount": "576"
+        },
+        "servesCuisine": ["Japanese", "Izakaya", "Sushi", "Grilled"],
+        "sameAs": "https://maps.app.goo.gl/DSfd6rESM5Y9FoGD7"
+    }
+    </script>
+    
+    <title>竹汌日式居酒屋 - 花蓮燒烤壽司居酒屋推薦</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        /* ============================================
+           設計系統規範 (Design System & Tokens)
+           ============================================
+           品牌: 竹汌日式居酒屋
+           風格: 日式居酒屋文化 + 現代簡約設計
+           主題: 溫暖、親切、高級感
+           ============================================ */
+        
+        :root {
+            /* 色彩系統 - 語意化設計 Token */
+            --primary: #8B4513;           /* 棕色 - 日式木質調 */
+            --secondary: #D4A574;         /* 淡棕色 - 清酒與米色調 */
+            --accent: #C85A3A;            /* 紅橙色 - 熱情與活力 */
+            --background: #FFFBF5;        /* 米白色 - 溫暖背景 */
+            --foreground: #2C2C2C;        /* 深灰色 - 高對比文字 */
+            --muted: #A89968;             /* 土色 - 次要文字 */
+            --border: #E8DCC8;            /* 淺米色 - 邊框 */
+            --success: #6B8E23;           /* 橄欖綠 - 成功狀態 */
+            --warning: #D97706;           /* 琥珀色 - 警告狀態 */
+            
+            /* 間距系統 */
+            --space-xs: 4px;
+            --space-sm: 8px;
+            --space-md: 16px;
+            --space-lg: 24px;
+            --space-xl: 32px;
+            --space-2xl: 48px;
+            --space-3xl: 64px;
+            
+            /* 圓角系統 */
+            --radius-sm: 4px;
+            --radius-md: 8px;
+            --radius-lg: 12px;
+            --radius-xl: 16px;
+            
+            /* 陰影系統 */
+            --shadow-sm: 0 1px 2px rgba(0,0,0,0.05);
+            --shadow-md: 0 4px 6px rgba(0,0,0,0.1);
+            --shadow-lg: 0 10px 15px rgba(0,0,0,0.15);
+            --shadow-xl: 0 20px 25px rgba(0,0,0,0.2);
+            
+            /* 轉場系統 */
+            --transition-fast: 150ms ease-out;
+            --transition-base: 300ms ease-out;
+            --transition-slow: 500ms ease-out;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: var(--background);
+            color: var(--foreground);
+            line-height: 1.6;
+        }
+        
+        /* 排版系統 */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 900;
+            letter-spacing: -0.03em;
+            margin-bottom: var(--space-lg);
+        }
+        
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: var(--space-xl);
+            color: var(--primary);
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+            margin-bottom: var(--space-md);
+            color: var(--foreground);
+        }
+        
+        p {
+            margin-bottom: var(--space-md);
+            font-size: 1rem;
+            line-height: 1.8;
+        }
+        
+        /* 按鈕系統 */
+        .btn {
+            display: inline-block;
+            padding: var(--space-md) var(--space-xl);
+            border-radius: var(--radius-lg);
+            font-size: 1rem;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all var(--transition-base);
+            border: none;
+            text-align: center;
+            min-height: 44px;
+            min-width: 44px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary);
+            color: white;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--accent);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .btn-primary:focus {
+            outline: 2px solid var(--primary);
+            outline-offset: 2px;
+        }
+        
+        .btn-secondary {
+            background-color: var(--secondary);
+            color: var(--foreground);
+            border: 2px solid var(--primary);
+        }
+        
+        .btn-secondary:hover {
+            background-color: var(--primary);
+            color: white;
+            transform: translateY(-2px);
+        }
+        
+        /* 卡片系統 */
+        .card {
+            background-color: white;
+            border-radius: var(--radius-lg);
+            padding: var(--space-lg);
+            box-shadow: var(--shadow-md);
+            transition: all var(--transition-base);
+            border: 1px solid var(--border);
+        }
+        
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        /* 容器與間距 */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--space-lg);
+        }
+        
+        .section {
+            padding: var(--space-3xl) 0;
+        }
+        
+        .section-alt {
+            background-color: rgba(212, 165, 116, 0.08);
+        }
+        
+        /* 圖片系統 */
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            border-radius: var(--radius-lg);
+        }
+        
+        /* 焦點指示器 - 無障礙設計 */
+        *:focus-visible {
+            outline: 2px solid var(--primary);
+            outline-offset: 2px;
+        }
+        
+        /* ============================================
+           區塊樣式
+           ============================================ */
+        
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, rgba(139, 69, 19, 0.85) 0%, rgba(200, 90, 58, 0.85) 100%),
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23FFFBF5" width="1200" height="600"/><path fill="%23D4A574" opacity="0.1" d="M0 300L100 250L200 300L300 200L400 300L500 250L600 300L700 200L800 300L900 250L1000 300L1100 200L1200 300V600H0Z"/></svg>');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(to left, rgba(212, 165, 116, 0.15), transparent);
+            z-index: 0;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            animation: fadeInUp 1s ease-out;
+        }
+        
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: var(--space-lg);
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            animation: slideDown 0.8s ease-out;
+        }
+        
+        .hero .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: var(--space-2xl);
+            opacity: 0.95;
+            animation: slideUp 0.8s ease-out 0.2s both;
+        }
+        
+        .hero .cta-button {
+            animation: slideUp 0.8s ease-out 0.4s both;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-3xl);
+            align-items: center;
+        }
+        
+        .about-text {
+            padding: var(--space-xl);
+        }
+        
+        .about-text blockquote {
+            font-size: 1.25rem;
+            font-style: italic;
+            color: var(--primary);
+            border-left: 4px solid var(--accent);
+            padding-left: var(--space-lg);
+            margin: var(--space-lg) 0;
+            line-height: 1.8;
+        }
+        
+        .about-image {
+            position: relative;
+            overflow: hidden;
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform var(--transition-slow);
+        }
+        
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+        
+        /* Services Grid - Bento Box */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: var(--space-lg);
+            grid-auto-rows: auto;
+        }
+        
+        .service-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            transition: all var(--transition-base);
+            cursor: pointer;
+            min-height: 250px;
+        }
+        
+        .service-card:nth-child(2) {
+            grid-column: span 2;
+        }
+        
+        .service-card:nth-child(5) {
+            grid-column: span 2;
+        }
+        
+        .service-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform var(--transition-base);
+            border-radius: var(--radius-lg);
+        }
+        
+        .service-card:hover img {
+            transform: scale(1.1);
+        }
+        
+        .service-card-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(139, 69, 19, 0.7) 0%, rgba(200, 90, 58, 0.7) 100%);
+            display: flex;
+            align-items: flex-end;
+            padding: var(--space-lg);
+            opacity: 0;
+            transition: opacity var(--transition-base);
+        }
+        
+        .service-card:hover .service-card-overlay {
+            opacity: 1;
+        }
+        
+        .service-card-text {
+            color: white;
+        }
+        
+        .service-card-text h3 {
+            color: white;
+            margin-bottom: var(--space-sm);
+        }
+        
+        /* FAQ Section */
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            margin-bottom: var(--space-lg);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+        }
+        
+        .faq-question {
+            width: 100%;
+            padding: var(--space-lg);
+            background-color: var(--secondary);
+            color: var(--foreground);
+            border: none;
+            text-align: left;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all var(--transition-base);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            min-height: 44px;
+        }
+        
+        .faq-question:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+        
+        .faq-question:focus {
+            outline: 2px solid var(--primary);
+            outline-offset: -2px;
+        }
+        
+        .faq-icon {
+            font-size: 1.5rem;
+            transition: transform var(--transition-base);
+        }
+        
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+        
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            background-color: white;
+            transition: max-height var(--transition-base);
+        }
+        
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            padding: var(--space-lg);
+        }
+        
+        .faq-answer p {
+            margin: 0;
+            line-height: 1.8;
+        }
+        
+        /* Contact Section */
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-3xl);
+            align-items: start;
+        }
+        
+        .contact-info {
+            background-color: rgba(212, 165, 116, 0.1);
+            padding: var(--space-2xl);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border);
+        }
+        
+        .contact-item {
+            margin-bottom: var(--space-xl);
+            display: flex;
+            gap: var(--space-lg);
+        }
+        
+        .contact-icon {
+            font-size: 1.5rem;
+            color: var(--primary);
+            min-width: 30px;
+            text-align: center;
+        }
+        
+        .contact-text {
+            flex: 1;
+        }
+        
+        .contact-text strong {
+            display: block;
+            color: var(--primary);
+            margin-bottom: var(--space-sm);
+        }
+        
+        .contact-text a {
+            color: var(--accent);
+            text-decoration: none;
+            transition: color var(--transition-base);
+        }
+        
+        .contact-text a:hover {
+            color: var(--primary);
+            text-decoration: underline;
+        }
+        
+        .map-container {
+            position: relative;
+            width: 100%;
+            padding-bottom: 100%;
+            height: 0;
+            overflow: hidden;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .map-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            border-radius: var(--radius-lg);
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--primary);
+            color: white;
+            padding: var(--space-2xl) 0;
+            text-align: center;
+            margin-top: var(--space-3xl);
+        }
+        
+        footer p {
+            margin: 0;
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+        
+        /* 無障礙設計 - 跳過連結 */
+        .skip-to-main {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: var(--primary);
+            color: white;
+            padding: var(--space-md) var(--space-lg);
+            text-decoration: none;
+            z-index: 100;
+        }
+        
+        .skip-to-main:focus {
+            top: 0;
+        }
+        
+        /* 響應式設計 */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            h2 {
+                font-size: 2rem;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero .subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: var(--space-2xl);
+            }
+            
+            .services-grid {
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            }
+            
+            .service-card:nth-child(2),
+            .service-card:nth-child(5) {
+                grid-column: span 1;
+            }
+            
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .section {
+                padding: var(--space-2xl) 0;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            h2 {
+                font-size: 1.5rem;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .container {
+                padding: 0 var(--space-md);
+            }
+            
+            .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 跳過連結 - 無障礙設計 -->
+    <a href="#main-content" class="skip-to-main">跳至主要內容</a>
+    
+    <!-- Header -->
+    <header class="hero" role="banner">
+        <div class="hero-content">
+            <h1>竹汌日式居酒屋</h1>
+            <p class="subtitle">花蓮最受歡迎的日式燒烤・壽司・居酒屋</p>
+            <a href="#contact" class="btn btn-primary" aria-label="聯絡我們，預約位置">立即預約</a>
+        </div>
+    </header>
+    
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- About Section -->
+        <section class="section section-alt" id="about" aria-labelledby="about-heading">
+            <div class="container">
+                <h2 id="about-heading">關於我們</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>竹汌日式居酒屋以傳統日本居酒屋文化為核心，提供最新鮮的壽司、精選的燒烤與串燒，搭配精心挑選的日本清酒。我們相信每一道料理都應該用心製作，每一位客人都值得最溫暖的招待。</p>
+                        <blockquote>「最好吃的日本料理，親切的老闆與員工」</blockquote>
+                        <p>這是我們客人的評價，也是我們堅持的承諾。無論是朋友聚餐、家庭慶祝或商務應酬，竹汌都是您最佳的選擇。</p>
+                    </div>
+                    <div class="about-image">
+                        <img src="data:image/webp;base64,UklGRiYAAABXRUJQVlA4IBYAAAAwAQCdASoBAAEADsAcJaACdLoA/gAA/v//AAA=" alt="竹汌日式居酒屋溫暖的店內環境，展示日式木質調裝潢與溫暖燈光" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Services Section -->
+        <section class="section" id="services" aria-labelledby="services-heading">
+            <div class="container">
+                <h2 id="services-heading">招牌料理</h2>
+                <div class="services-grid">
+                    <article class="service-card" role="img" aria-label="新鮮生魚片拼盤">
+                        <img src="data:image/webp;base64,UklGRiYAAABXRUJQVlA4IBYAAAAwAQCdASoBAAEADsAcJaACdLoA/gAA/v//AAA=" alt="新鮮生魚片拼盤，展示多種日本海鮮" loading="lazy">
+                        <div class="service-card-overlay">
+                            <div class="service-card-text">
+                                <h3>新鮮生魚片</h3>
+                                <p>每日精選最新鮮的海鮮</p>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="service-card" role="img" aria-label="溫泉嫩煎牛，日式居酒屋經典料理">
+                        <img src="data:image/webp;base64,UklGRiYAAABXRUJQVlA4IBYAAAAwAQCdASoBAAEADsAcJaACdLoA/gAA/v//AAA=" alt="溫泉嫩煎牛，日式經典料理" loading="lazy">
+                        <div class="service-card-overlay">
+                            <div class="service-card-text">
+                                <h3>溫泉嫩煎牛</h3>
+                                <p>嫩肩牛搭配溫泉蛋，絕妙組合</p>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="service-card" role="img" aria-label="炸蝦壽司，酥脆與鮮美的完美結合">
+                        <img src="data:image/webp;base64,UklGRiYAAABXRUJQVlA4IBYAAAAwAQCdASoBAAEADsAcJaACdLoA/gAA/v//AAA=" alt="炸蝦壽司，酥脆與鮮美的完美結合" loading="lazy">
+                        <div class="service-card-overlay">
+                            <div class="service-card-text">
+                                <h3>炸蝦壽司</h3>
+                                <p>客人最愛的招牌壽司</p>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="service-card" role="img" aria-label="日式串燒，多種選擇任您挑選">
+                        <img src="data:image/webp;base64,UklGRiYAAABXRUJQVlA4IBYAAAAwAQCdASoBAAEADsAcJaACdLoA/gAA/v//AAA=" alt="日式串燒，多種選擇任您挑選" loading="lazy">
+                        <div class="service-card-overlay">
+                            <div class="service-card-text">
+                                <h3>日式串燒</h3>
+                                <p>現烤現吃，香氣四溢</p>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="service-card" role="img" aria-label="握壽司拼盤，職人手工製作">
+                        <img src="data:image/webp;base64,UklGRiYAAABXRUJQVlA4IBYAAAAwAQCdASoBAAEADsAcJaACdLoA/gAA/v//AAA=" alt="握壽司拼盤，職人手工製作" loading="lazy">
+                        <div class="service-card-overlay">
+                            <div class="service-card-text">
+                                <h3>握壽司拼盤</h3>
+                                <p>職人精心製作的壽司藝術</p>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="service-card" role="img" aria-label="精選清酒，來自日本各地">
+                        <img src="data:image/webp;base64,UklGRiYAAABXRUJQVlA4IBYAAAAwAQCdASoBAAEADsAcJaACdLoA/gAA/v//AAA=" alt="精選清酒收藏，來自日本各地" loading="lazy">
+                        <div class="service-card-overlay">
+                            <div class="service-card-text">
+                                <h3>精選清酒</h3>
+                                <p>日本各地的頂級清酒</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        
+        <!-- FAQ Section -->
+        <section class="section section-alt" id="faq" aria-labelledby="faq-heading">
+            <div class="container">
+                <h2 id="faq-heading">常見問題</h2>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-1">
+                            <span>需要事先預約嗎？</span>
+                            <span class="faq-icon" aria-hidden="true">▼</span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-1">
+                            <p>建議提前預約以確保有位置，尤其是週末和假日。您可以撥打電話 +886 3 832 0920 或透過 Facebook 聯絡我們。臨時客人也歡迎，但可能需要等候。</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-2">
+                            <span>有提供外帶或外送服務嗎？</span>
+                            <span class="faq-icon" aria-hidden="true">▼</span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-2">
+                            <p>是的，我們提供外帶和外送服務。由於壽司和燒烤最好現做現吃，建議外帶時提前 15-20 分鐘預訂，以確保食物的最佳品質。</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-3">
+                            <span>是否有素食或過敏原選項？</span>
+                            <span class="faq-icon" aria-hidden="true">▼</span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-3">
+                            <p>我們有素食選項，包括素食壽司和蔬菜串燒。如果您有特殊飲食需求或過敏症狀，請在預約或點餐時告知我們的工作人員，我們會盡力協助。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section class="section" id="contact" aria-labelledby="contact-heading">
+            <div class="container">
+                <h2 id="contact-heading">聯絡我們</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-text">
+                                <strong>地址</strong>
+                                <p>花蓮市進豐街 6-3 號</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-text">
+                                <strong>電話</strong>
+                                <p><a href="tel:+886-3-832-0920">+886 3 832 0920</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">🕐</div>
+                            <div class="contact-text">
+                                <strong>營業時間</strong>
+                                <p>每日下午 5:30 - 午夜 12:00</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">💰</div>
+                            <div class="contact-text">
+                                <strong>消費價位</strong>
+                                <p>NT$400–600 人均</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">👥</div>
+                            <div class="contact-text">
+                                <strong>評價</strong>
+                                <p>4.7 星 (576 則評論)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">📱</div>
+                            <div class="contact-text">
+                                <strong>Facebook</strong>
+                                <p><a href="https://www.facebook.com/takumi.izakaya" target="_blank" rel="noopener noreferrer">竹汌日式居酒屋</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3635.8234567890123!2d121.6071183!3d23.9831026!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34689fc338e701a9%3A0x5465714289660951!2z56eR5pSu5pil5pil5pil5pil!5e0!3m2!1szh-TW!2stw!4v1234567890" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="竹汌日式居酒屋位置地圖"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <p>竹汌日式居酒屋 ｜ © 2026 Design by 花蓮瓊瑤打字行</p>
+    </footer>
+    
+    <!-- FAQ Accordion Script -->
+    <script>
+        // 無障礙設計 - FAQ 手風琴功能
+        document.querySelectorAll('.faq-question').forEach(button => {
+            button.addEventListener('click', function() {
+                const item = this.closest('.faq-item');
+                const isActive = item.classList.contains('active');
+                
+                // 關閉所有其他項目
+                document.querySelectorAll('.faq-item').forEach(faqItem => {
+                    faqItem.classList.remove('active');
+                    faqItem.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+                });
+                
+                // 切換當前項目
+                if (!isActive) {
+                    item.classList.add('active');
+                    this.setAttribute('aria-expanded', 'true');
+                }
+            });
+            
+            // 鍵盤導航支援
+            button.addEventListener('keydown', function(e) {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    this.click();
+                }
+            });
+        });
+        
+        // 平滑滾動支援
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href !== '#' && document.querySelector(href)) {
+                    e.preventDefault();
+                    document.querySelector(href).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
